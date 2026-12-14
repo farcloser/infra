@@ -6,6 +6,7 @@ module tools
 go 1.27.4
 
 tool (
+	github.com/farcloser/dnsctl/cmd/dnsctl
 	github.com/forkcloser/dot/cmd/dot
 	github.com/forkcloser/git-validation/cmd/git-validation
 	github.com/forkcloser/godolint/cmd/godolint
@@ -16,12 +17,15 @@ require (
 	github.com/alecthomas/kong v1.17.0 // indirect
 	github.com/bmatcuk/doublestar/v4 v4.10.3 // indirect
 	github.com/containerd/typeurl/v2 v2.3.0 // indirect
+	github.com/farcloser/dnsctl v0.0.0-20261214052838-27cb1776d468 // indirect
+	github.com/forkcloser/blake3 v1.1.0 // indirect
 	github.com/forkcloser/dot v1.4.0 // indirect
 	github.com/forkcloser/git-validation v0.1.1 // indirect
 	github.com/forkcloser/go-graphviz v0.6.0 // indirect
 	github.com/forkcloser/godolint v0.6.0 // indirect
 	github.com/forkcloser/xos v0.1.2 // indirect
 	github.com/forkcloser/yamlfmt v0.2.1 // indirect
+	github.com/getsentry/sentry-go v0.50.0 // indirect
 	github.com/google/go-cmp v0.7.0 // indirect
 	github.com/lmittmann/tint v1.2.1 // indirect
 	github.com/mattn/go-isatty v0.0.24 // indirect
@@ -33,6 +37,7 @@ require (
 	github.com/tetratelabs/wazero v1.12.0 // indirect
 	go.yaml.in/yaml/v3 v3.0.6 // indirect
 	go.yaml.in/yaml/v4 v4.0.0 // indirect
+	golang.org/x/crypto v0.58.0 // indirect
 	golang.org/x/image v0.48.0 // indirect
 	golang.org/x/sys v0.50.0 // indirect
 	golang.org/x/text v0.44.0 // indirect
