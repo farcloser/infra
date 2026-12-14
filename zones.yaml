@@ -1,0 +1,119 @@
+# Every domain the organisation owns, and every record set its zone
+# carries. This file is the whole zone: a record set in DNS and not here
+# is deleted on apply. The apex is the empty subname; the apex NS set is
+# deSEC's own and is never written. CNAME and MX targets are absolute,
+# with the trailing dot; TXT records keep their quotes, as deSEC takes
+# them. deSEC refuses a TTL under 3600.
+zones:
+  - name: farcloser.world
+    registrar: gandi
+    records:
+      # ProtonMail: delivery, sender policy, DKIM, and the domain's verification.
+      - subname: ""
+        type: MX
+        ttl: 3600
+        records: ["10 mail.protonmail.ch.", "20 mailsec.protonmail.ch."]
+      - subname: ""
+        type: TXT
+        ttl: 3600
+        records: ['"protonmail-verification=a1a72217157cb524b1fbabdfe310969f86db2a12"', '"v=spf1 include:_spf.protonmail.ch mx ~all"']
+      - subname: _dmarc
+        type: TXT
+        ttl: 3600
+        records: ['"v=DMARC1; p=none; rua=mailto:dmp42+dmarc@pm.me"']
+      - subname: protonmail._domainkey
+        type: CNAME
+        ttl: 3600
+        records: ["protonmail.domainkey.d2cwyptgjpzdjebl7lo37dc6wtgmbrvuwhoxqy5q3zcsy5xpdhrqa.domains.proton.ch."]
+      - subname: protonmail2._domainkey
+        type: CNAME
+        ttl: 3600
+        records: ["protonmail2.domainkey.d2cwyptgjpzdjebl7lo37dc6wtgmbrvuwhoxqy5q3zcsy5xpdhrqa.domains.proton.ch."]
+      - subname: protonmail3._domainkey
+        type: CNAME
+        ttl: 3600
+        records: ["protonmail3.domainkey.d2cwyptgjpzdjebl7lo37dc6wtgmbrvuwhoxqy5q3zcsy5xpdhrqa.domains.proton.ch."]
+      # The vanity import host for farcloser's Go modules, served by Netlify
+      # until its pages move to Cloudflare.
+      - subname: go
+        type: CNAME
+        ttl: 3600
+        records: ["stellar-faun-6226e0.netlify.app."]
+      # Home: the apex, every name not listed (the wildcard), and the names
+      # reserved for services at home, all on the home connection's address.
+      - subname: "*"
+        type: A
+        ttl: 3600
+        records: ["76.14.116.244"]
+      - subname: ""
+        type: A
+        ttl: 3600
+        records: ["76.14.116.244"]
+      - subname: controller
+        type: CNAME
+        ttl: 3600
+        records: ["host-home.farcloser.world."]
+      - subname: duncan
+        type: CNAME
+        ttl: 3600
+        records: ["host-home.farcloser.world."]
+      - subname: elastic
+        type: CNAME
+        ttl: 3600
+        records: ["host-home.farcloser.world."]
+      - subname: experimental
+        type: CNAME
+        ttl: 3600
+        records: ["host-home.farcloser.world."]
+      - subname: home
+        type: CNAME
+        ttl: 3600
+        records: ["host-home.farcloser.world."]
+      - subname: host-home
+        type: A
+        ttl: 3600
+        records: ["76.14.116.244"]
+      - subname: kibana
+        type: CNAME
+        ttl: 3600
+        records: ["host-home.farcloser.world."]
+      - subname: lights
+        type: CNAME
+        ttl: 3600
+        records: ["host-home.farcloser.world."]
+      - subname: monitor
+        type: CNAME
+        ttl: 3600
+        records: ["host-home.farcloser.world."]
+      - subname: music
+        type: CNAME
+        ttl: 3600
+        records: ["host-home.farcloser.world."]
+      - subname: photo
+        type: CNAME
+        ttl: 3600
+        records: ["host-home.farcloser.world."]
+      - subname: printer
+        type: CNAME
+        ttl: 3600
+        records: ["host-home.farcloser.world."]
+      - subname: roon
+        type: CNAME
+        ttl: 3600
+        records: ["host-home.farcloser.world."]
+      - subname: router
+        type: CNAME
+        ttl: 3600
+        records: ["host-home.farcloser.world."]
+      - subname: sat
+        type: CNAME
+        ttl: 3600
+        records: ["host-home.farcloser.world."]
+      - subname: sinema
+        type: CNAME
+        ttl: 3600
+        records: ["host-home.farcloser.world."]
+      - subname: superset
+        type: CNAME
+        ttl: 3600
+        records: ["host-home.farcloser.world."]
