@@ -11,8 +11,16 @@ The zones are served by [deSEC](https://desec.io); Gandi is the registrar, which
 delegation to deSEC's nameservers and the DNSSEC key published for each zone.
 
 [`dnsctl`](https://github.com/farcloser/dnsctl) applies it: it compares the file with
-deSEC and Gandi on every run, keeps no state, and plans before it applies. The recipes
-that run it arrive with its first release.
+deSEC and Gandi on every run, keeps no state, and plans before it applies. It is a tool
+directive in `.limen/tools/go.mod`, built by the pinned toolchain:
+
+```sh
+just check    # validate zones.yaml; no token, no network
+just plan     # what apply would change
+just apply    # make deSEC and Gandi match the file
+```
+
+`plan` and `apply` read their tokens from the environment, as dnsctl's README lists them.
 
 ## farcloser.world
 
