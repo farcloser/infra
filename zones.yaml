@@ -7,6 +7,9 @@
 zones:
   - name: farcloser.world
     registrar: gandi
+    # The move from Gandi LiveDNS, one phase per apply: staged, unsigned, delegated,
+    # then none, each after its wait (README, farcloser.world).
+    phase: staged
     records:
       # ProtonMail: delivery, sender policy, DKIM, and the domain's verification.
       - subname: ""
