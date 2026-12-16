@@ -15,6 +15,14 @@ Desktop.ini
 # Build output and Go artifacts
 /.build
 
+# OpenTofu: provider binaries, state and plans never enter the tree; the
+# lock file (.terraform.lock.hcl) does, it is the provider pin.
+.terraform/
+*.tfstate
+*.tfstate.*
+*.tfplan
+*.tfvars
+
 # Scratch / work-in-progress files
 # *.local
 /_scratch

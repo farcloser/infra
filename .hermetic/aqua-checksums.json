@@ -216,6 +216,26 @@
       "algorithm": "sha256"
     },
     {
+      "id": "github_release/github.com/opentofu/opentofu/v1.13.11/tofu_1.13.11_darwin_arm64.tar.gz",
+      "checksum": "C8EE182CCAEF2385133724D5267143AA209908F959ABFA90BE327348F21D9C4E",
+      "algorithm": "sha256"
+    },
+    {
+      "id": "github_release/github.com/opentofu/opentofu/v1.13.11/tofu_1.13.11_linux_amd64.tar.gz",
+      "checksum": "A1A6709A90D0E83A8AD8108DF9A1AEEC7E9D33127670E5A4CCBE244125A79E44",
+      "algorithm": "sha256"
+    },
+    {
+      "id": "github_release/github.com/opentofu/opentofu/v1.13.11/tofu_1.13.11_linux_arm64.tar.gz",
+      "checksum": "F161E2190A1B1C743748BC73ACB2A0D9F139E01334D10FBF5213CED0CF7484AA",
+      "algorithm": "sha256"
+    },
+    {
+      "id": "github_release/github.com/opentofu/opentofu/v1.13.11/tofu_1.13.11_windows_amd64.tar.gz",
+      "checksum": "FDC03676AC0ECA055F540A09D219E5BCBF01572CDA9AA03649EDE388CD8B385D",
+      "algorithm": "sha256"
+    },
+    {
       "id": "github_release/github.com/packcloser/curl/v8.23.0.4/curl_8.23.0.4_darwin_arm64.tar.gz",
       "checksum": "207732CB65F74FAA52FAF8AE3161062E22C842CA694EEB01F540F6195F662F7F",
       "algorithm": "sha256"
