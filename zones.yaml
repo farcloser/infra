@@ -37,12 +37,12 @@ zones:
         type: CNAME
         ttl: 3600
         records: ["protonmail3.domainkey.d2cwyptgjpzdjebl7lo37dc6wtgmbrvuwhoxqy5q3zcsy5xpdhrqa.domains.proton.ch."]
-      # The vanity import host for farcloser's Go modules, served by Netlify
-      # until its pages move to Cloudflare.
+      # The vanity import host for farcloser's Go modules, served by
+      # Cloudflare Pages (sites.tf).
       - subname: go
         type: CNAME
         ttl: 3600
-        records: ["stellar-faun-6226e0.netlify.app."]
+        records: ["website-go-386.pages.dev."]
       # Home: the apex, every name not listed (the wildcard), and the names
       # reserved for services at home, all on the home connection's address.
       - subname: "*"
