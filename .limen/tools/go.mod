@@ -17,7 +17,7 @@ require (
 	github.com/alecthomas/kong v1.17.0 // indirect
 	github.com/bmatcuk/doublestar/v4 v4.10.3 // indirect
 	github.com/containerd/typeurl/v2 v2.3.0 // indirect
-	github.com/farcloser/dnsctl v0.0.0-20261216165250-8cbca074350c // indirect
+	github.com/farcloser/dnsctl v0.0.0-20261217063210-5116babf17ac // indirect
 	github.com/forkcloser/blake3 v1.1.0 // indirect
 	github.com/forkcloser/dot v1.4.0 // indirect
 	github.com/forkcloser/git-validation v0.1.1 // indirect
