@@ -18,9 +18,18 @@ directive in `.limen/tools/go.mod`, built by the pinned toolchain:
 just check    # validate zones.yaml; no token, no network
 just plan     # what apply would change
 just apply    # make deSEC and Gandi match the file
+just tokens-plan               # how the deSEC tokens differ from what the zones imply
+just tokens-apply <directory>  # set them; a new token's secret goes to a file there
 ```
 
 `plan` and `apply` read their tokens from the environment, as dnsctl's README lists them.
+The deSEC tokens they use are named in `zones.yaml`, one per role: `plan` may only read,
+`apply` writes the zones of the file, `create` only creates a zone. `tokens-plan` and
+`tokens-apply` give each the rights its role implies and nothing more, creating the ones
+the account lacks; they read `DESEC_ADMIN_TOKEN`, a token that may manage every other, so
+it stays on the laptop and in no workflow. The directory given to `tokens-apply` must be
+outside every repository: a new token's secret is written there once, moved where its runs
+read it, then deleted.
 
 ## farcloser.world
 
