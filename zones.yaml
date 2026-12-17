@@ -4,6 +4,10 @@
 # deSEC's own and is never written. CNAME and MX targets are absolute,
 # with the trailing dot; TXT records keep their quotes, as deSEC takes
 # them. deSEC refuses a TTL under 3600.
+tokens:
+  plan: farcloser-infra-plan
+  apply: farcloser-infra-apply
+  create: farcloser-infra-create
 zones:
   - name: farcloser.world
     registrar: gandi

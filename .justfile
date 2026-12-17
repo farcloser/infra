@@ -26,3 +26,15 @@ plan: (_go-tool "dnsctl" "github.com/farcloser/dnsctl/cmd/dnsctl")
 # Make deSEC and the registrar match the zones file.
 apply: (_go-tool "dnsctl" "github.com/farcloser/dnsctl/cmd/dnsctl")
     {{ dnsctl }} apply zones.yaml
+
+# Reads DESEC_ADMIN_TOKEN, which may manage every token of the account: never give it
+# to a workflow.
+# How the deSEC tokens zones.yaml names differ from the rights its zones imply.
+tokens-plan: (_go-tool "dnsctl" "github.com/farcloser/dnsctl/cmd/dnsctl")
+    {{ dnsctl }} tokens plan zones.yaml || [ $? -eq 2 ]
+
+# A new token's secret is written once, to its own file under `secrets`, which must be
+# outside every repository; move it where its runs read it, then delete the file.
+# Give those tokens their rights, creating the ones the account lacks.
+tokens-apply secrets: (_go-tool "dnsctl" "github.com/farcloser/dnsctl/cmd/dnsctl")
+    {{ dnsctl }} tokens apply zones.yaml --secrets-dir={{ quote(secrets) }}
