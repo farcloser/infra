@@ -23,7 +23,7 @@ concurrency:
 
 jobs:
   limen:
-    uses: farcloser/limen/.github/workflows/limen-verify.yaml@a3f64b57f713fc9f1b695b4e729a5b6beba86f60 # v0.33.0
+    uses: farcloser/limen/.github/workflows/limen-verify.yaml@39e582c33af87abbe5abfc50838a4f280ba301fe # v0.37.0
     permissions:
       contents: read
       # A project that needs another runner set, or whose tests read fixtures

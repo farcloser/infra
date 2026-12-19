@@ -165,6 +165,10 @@ chapter; the procedure is limen's `skills/contribute`.
   came about.
 - **Lead with the answer.** Short sentences; no preamble; no narration of your own
   reasoning.
+- **Signal, not noise.** A message, to the human or to another session, says only what its
+  reader needs: a result, a decision to make, or a blocker. No account of the steps taken,
+  no filler, no background. When nothing needs saying, send nothing. A question to the human
+  goes first in the message, on its own.
 - **Correct first; never ask the human for a preference.** The answer is always the correct
   choice, proper architecture and the practice that is best or sets it: make it, state it
   in one line. The human is asked only for what only the human can give: an approval, a
@@ -237,10 +241,12 @@ chapter; the procedure is limen's `skills/contribute`.
   get wrong at that spot; never provenance, versions, or what the code visibly does. The
   reasoning goes in the commit message. See the book's
   [generic principles](https://github.com/farcloser/limen/blob/main/book/principles.md).
-- **A module's `go` directive is the earliest Go release still supported upstream**, as
-  its first version (`go 1.N.0`), or the patch a dependency requires when that is higher
-  (what `go mod tidy` raises it to); never a newer release. The tools modules
-  (`.limen/tools/go.mod`, `.limen/tools/<name>/go.mod`) are exempt. See the book's
+- **A module's `go` directive is `go 1.27.0`**, in every module of every repository, one
+  kept apart for a package's tests included: the release the codebase is written against,
+  set by decision and kept until the next one, whatever upstream still supports and
+  whatever newer release the toolchain is on. It is higher only by the patch a dependency
+  requires (what `go mod tidy` raises it to); never lower, never a newer release. The tools
+  modules (`.limen/tools/go.mod`, `.limen/tools/<name>/go.mod`) are exempt. See the book's
   [baseline version](https://github.com/farcloser/limen/blob/main/book/dependencies-go.md#the-baseline-version).
 - **A `replace` directive is never committed**, nor anything that permits one (a
   `gomoddirectives` `replace-local` or `replace-allow-list`). A local replace is a
