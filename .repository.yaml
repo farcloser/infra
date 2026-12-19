@@ -1,0 +1,10 @@
+description: "Farcloser's domains and sites as code: DNS and the registrar through dnsctl from one zones file, Cloudflare Pages through OpenTofu"
+topics:
+  - cloudflare-pages
+  - desec
+  - dns
+  - dnssec
+  - gandi
+  - infrastructure-as-code
+  - opentofu
+  - r2
