@@ -6,7 +6,7 @@
 # The vanity import host for farcloser's Go modules: one page per module
 # path, each carrying its go-import tag.
 module "go" {
-  source = "https://github.com/forkcloser/infra/archive/35bed9ac555b4d9254c89e22206ac3b2c54f2e96.tar.gz//infra-35bed9ac555b4d9254c89e22206ac3b2c54f2e96/modules/static-site"
+  source = "https://github.com/forkcloser/infra/archive/51cf53a02168b9a838dd0d41434a96906ba3dcd4.tar.gz//infra-51cf53a02168b9a838dd0d41434a96906ba3dcd4/modules/static-site"
 
   account_id = var.cloudflare_account_id
   name       = "website-go"
